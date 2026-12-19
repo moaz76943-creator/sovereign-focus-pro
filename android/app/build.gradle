@@ -11,12 +11,12 @@ if (keystorePropertiesFile.exists()) {
 
 android {
     namespace "com.moaz.focusstudiopro"
-    compileSdk 35
+    compileSdk 36
 
     defaultConfig {
         applicationId "com.moaz.focusstudiopro"
         minSdk 24
-        targetSdk 35
+        targetSdk 36
         versionCode 13
         versionName "2.0.0"
     }
